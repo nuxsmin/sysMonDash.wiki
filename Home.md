@@ -1,0 +1,35 @@
+# Welcome to the sysMonDash wiki!
+
+## What is sysMonDash?
+
+As its name, it's a systems monitor dashboard, which means that it will get all those important events (non OK states) from a monitoring system and will put them on a single display to easy acknowledging.
+
+Actually there are two major backends supported:
+
+* Icinga/Nagios: through status.dat file or livestatus plugin (recomended)
+* Zabbix: through its own web API
+
+There are some nice features that would improve the event handling:
+
+* The ability to filter out which hosts events that you want to be put at the main display.
+* You can also filter out which services you don't want to be displayed at the main screen.
+* And finally, you can set some critical hosts/services that will be always shown (non OK states).
+
+## How can I get it working?
+
+Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user). 
+
+Now you can set some options like:
+
+* **Refresh time (s)**: how many seconds the main view will wait until refreshing it.
+* **New event timeout (s)**: how many seconds the newly created events (non OK states) will be flashing at the main screen. Notice that the OK states will be displayed (not flashing) for a half of that time.
+* **Maximum events to show**: how many events will be shown at the main screen. Think about when a communication issue takes place, you can get a bunch of annoying events at the view.
+* **Show events (*) **: which of these columns you want to be shown.
+* **Shown hosts REGEX at main view**: filter out which hosts events that you want to be put at the main display.
+* **Hidden services REGEX at main view**: filter out which services you don't want to be displayed at the main screen.
+* **Critical items**: a comma separated list of critical hosts/services that will be always shown (non OK states).
+* **Client URL**: you can put sysMonDash on a webserver that acts as a client to the monitoring webserver. In this scenario there would be tow sysMonDash instances: client (at the webserver)  and server (at the monitoring server). This option is set at the server side.
+* **Remote server URL**: the sysMonDash instance acts as a client. This option is set at the client side.
+* **Monitoring server URL**: this option is only to point some links to the backend web monitoring interface.
+
+
