@@ -32,4 +32,8 @@ Now you can set some options like:
 * **Remote server URL**: the sysMonDash instance acts as a client. This option is set at the client side.
 * **Monitoring server URL**: this option is only to point some links to the backend web monitoring interface.
 
+## How can I change configuration options?
 
+Easily...
+
+For security reasons, every time you make a configuration change, the app will generate an unique id that will be stored within the config file (hash tag), so once you point the browser to the config.php URL, you will be asked for that id. The config file is located at "/etc/sysMonDash/config.xml"
