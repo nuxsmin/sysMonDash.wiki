@@ -13,7 +13,8 @@ There are some nice features that would improve the event handling:
 
 * The ability to filter out which hosts events that you want to be put at the main display.
 * You can also filter out which services you don't want to be displayed at the main screen.
-* And finally, you can set some critical hosts/services that will be always shown (non OK states).
+* You can set some critical hosts/services that will be always shown (non OK states).
+* And finally, you can get which downtimes will be or have been triggered.
 
 ## How can I get it working?
 
@@ -32,8 +33,13 @@ Now you can set some options like:
 * **Remote server URL**: the sysMonDash instance acts as a client. This option is set at the client side.
 * **Monitoring server URL**: this option is only to point some links to the backend web monitoring interface.
 
-## How can I change configuration options?
+## What about to change the configuration options?
 
 Easily...
 
 For security reasons, every time you make a configuration change, the app will generate an unique id that will be stored within the config file (hash tag), so once you point the browser to the config.php URL, you will be asked for that id. The config file is located at "/etc/sysMonDash/config.xml"
+
+## Some screenshots
+
+![Main View](http://cloud.cygnux.org/sysMonDash/assets/sysMonDash.png)
+![Config View](http://cloud.cygnux.org/sysMonDash/assets/sysMonDash_config.png)
