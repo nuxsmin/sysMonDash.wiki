@@ -42,5 +42,5 @@ For security reasons, every time you make a configuration change, the app will g
 
 ## Some screenshots
 
-![Main View](http://cloud.cygnux.org/sysMonDash/assets/sysMonDash.png)
-![Config View](http://cloud.cygnux.org/sysMonDash/assets/sysMonDash_config.png)
+![Main View](http://sysmondash.cygnux.org/assets/sysMonDash.png)
+![Config View](http://sysmondash.cygnux.org/assets/sysMonDash_config.png)
