@@ -11,6 +11,7 @@ Actually there are two major backends supported:
 
 There are some nice features that would improve the event handling:
 
+* Multiple backends selection.
 * The ability to filter out which hosts events that you want to be put at the main display.
 * You can also filter out which services you don't want to be displayed at the main screen.
 * You can set some critical hosts/services that will be always shown (non OK states).
