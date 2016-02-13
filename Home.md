@@ -40,6 +40,12 @@ Easily...
 
 For security reasons, every time you make a configuration change, the app will generate an unique id that will be stored within the config file (hash tag), so once you point the browser to the config.php URL, you will be asked for that id. The config file is located at "/etc/sysMonDash/config.xml"
 
+## How events are filtered?
+
+sysMonDash only gets those events that are in a non OK state and you can set some filters to avoid some hosts/services from being shown at the main display, but they will be always shown at the "Show All" display.
+
+When some host/service is filtered out by any rule at the main display, the applied filter will be shown at the "Status Detail" column of each event. 
+
 ## Some screenshots
 
 ![Main View](http://sysmondash.cygnux.org/assets/sysMonDash.png)
