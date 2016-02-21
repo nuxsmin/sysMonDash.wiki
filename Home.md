@@ -46,6 +46,12 @@ sysMonDash only gets those events that are in a non OK state and you can set som
 
 When some host/service is filtered out by any rule at the main display, the applied filter will be shown at the "Status Detail" column of each event. 
 
+## What is a sysMonDash type backend?
+
+This is a special backend type which is used when you are going to pair two sysMonDash instances with the sysMonDash API. This allows to get multiple remote backends under the same monitoring display by proxying the requests through the sysMonDash API.
+
+In order to get it working, you will need to provide a secure API token for authentication purposes between the API client and server.
+
 ## Some screenshots
 
 ![Main View](http://sysmondash.cygnux.org/assets/sysMonDash.png)
