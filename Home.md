@@ -52,9 +52,11 @@ When some host/service is filtered out by any rule at the main display, the appl
 
 ## What is a sysMonDash type backend?
 
-This is a special backend type which is used when you are going to pair two sysMonDash instances with the sysMonDash API. This allows to get multiple remote backends under the same monitoring display by proxying the requests through the sysMonDash API.
+This is a special backend type which is used when you are going to pair two or more sysMonDash instances with the sysMonDash API. This allows to get multiple remote backends under the same monitoring display by proxying the requests through the sysMonDash API.
 
-In order to get it working, you will need to provide a secure API token for authentication purposes between the API client and server.
+In order to get it working, you will need to provide a secure API token for authentication purposes between the API client and server (sysMonDash instances).
+
+This kind of backend outputs the events data in raw mode, it means that the source backend filtering is not taken into account, so you'll get the whole data from the linked sysMonDash instance.
 
 ## Some screenshots
 
