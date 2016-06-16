@@ -12,6 +12,7 @@ Actually there are two major backends supported:
 There are some nice features that would improve the event handling:
 
 * Multiple backends selection.
+* Nested dashboards by using SMD backends type (sysMonDash API).
 * The ability to filter out which hosts events that you want to be put at the main display.
 * You can also filter out which services you don't want to be displayed at the main screen.
 * You can set some critical hosts/services that will be always shown (non OK states).
@@ -20,7 +21,7 @@ There are some nice features that would improve the event handling:
 
 ## How can I get it working?
 
-Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user). 
+Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (**make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user**). 
 
 Now you can set some options like:
 
