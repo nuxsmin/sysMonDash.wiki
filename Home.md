@@ -15,6 +15,7 @@ There are some nice features that would improve the event handling:
 * The ability to filter out which hosts events that you want to be put at the main display.
 * You can also filter out which services you don't want to be displayed at the main screen.
 * You can set some critical hosts/services that will be always shown (non OK states).
+* You can set the threshold level to show events (only on Zabbix backends).
 * And finally, you can get which downtimes will be or have been triggered.
 
 ## How can I get it working?
@@ -30,7 +31,7 @@ Now you can set some options like:
 * **Shown hosts REGEX at main view**: filter out which hosts events that you want to be put at the main display.
 * **Hidden services REGEX at main view**: filter out which services you don't want to be displayed at the main screen.
 * **Critical items**: a comma separated list of critical hosts/services that will be always shown (non OK states).
-* **Client URL**: you can put sysMonDash on a webserver that acts as a client to the monitoring webserver. In this scenario there would be tow sysMonDash instances: client (at the webserver)  and server (at the monitoring server). This option is set at the server side.
+* **Client URL**: you can put sysMonDash on a webserver that acts as a client to the monitoring webserver. In this scenario there would be two sysMonDash instances: client (at the webserver)  and server (at the monitoring server). This option is set at the server side.
 * **Remote server URL**: the sysMonDash instance acts as a client. This option is set at the client side.
 * **Monitoring server URL**: this option is only to point some links to the backend web monitoring interface.
 
@@ -39,6 +40,8 @@ Now you can set some options like:
 Easily...
 
 For security reasons, every time you make a configuration change, the app will generate an unique id that will be stored within the config file (hash tag), so once you point the browser to the config.php URL, you will be asked for that id. The config file is located at "/etc/sysMonDash/config.xml"
+
+You can also generate a fixed password, so you can access to sysMonDash configuration by using both methods.
 
 ## How events are filtered?
 
