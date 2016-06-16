@@ -58,4 +58,5 @@ In order to get it working, you will need to provide a secure API token for auth
 ## Some screenshots
 
 ![Main View](http://sysmondash.cygnux.org/assets/sysMonDash.png)
+
 ![Config View](http://sysmondash.cygnux.org/assets/sysMonDash_config.png)
