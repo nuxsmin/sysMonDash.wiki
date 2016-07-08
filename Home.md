@@ -27,7 +27,7 @@ Easy, you only need a PHP enabled webserver, download the package from https://g
 mkdir /etc/sysMonDash
 chown apache:apache /etc/sysMonDash
 ```
-Take care that the webserver user can differ from one distribution to other (www-data, httpd, ect)
+Take care that the webserver user can differ from one distribution to other (www-data, httpd, etc)
 
 Now you can set some options like:
 
