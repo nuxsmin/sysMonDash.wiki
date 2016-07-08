@@ -19,6 +19,13 @@ There are some nice features that would improve the event handling:
 * You can set the threshold level to show events (only on Zabbix backends).
 * And finally, you can get which downtimes will be or have been triggered.
 
+## Requirements?
+
+* Apache webserver (you can use whatever you want)
+* PHP >= 5.2 (prefered 5.5 or above)
+* SimpleXML PHP module (php-xml on some distributions)
+* cURL PHP module (if you need to use SMD type backends)
+
 ## How can I get it working?
 
 Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (**make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user**).
