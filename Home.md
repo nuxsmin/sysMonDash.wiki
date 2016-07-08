@@ -21,7 +21,13 @@ There are some nice features that would improve the event handling:
 
 ## How can I get it working?
 
-Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (**make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user**). 
+Easy, you only need a PHP enabled webserver, download the package from https://github.com/nuxsmin/sysMonDash/archive/master.zip and once it has been unpacked, you can point your browser to the webserver app root and load the config.php file (**make sure that the /etc/sysMonDash/ directory exists and it is writable by the webserver user**).
+
+```
+mkdir /etc/sysMonDash
+chown apache:apache /etc/sysMonDash
+```
+Take care that the webserver user can differ from one distribution to other (www-data, httpd, ect)
 
 Now you can set some options like:
 
