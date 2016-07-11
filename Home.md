@@ -1,8 +1,8 @@
 # Welcome to the sysMonDash wiki!
 
-## What is sysMonDash?
+## What is sysMonDash aka SMD?
 
-As its name, it's a systems monitor dashboard, which means that it will get all those important events (non OK states) from a monitoring system and will put them on a single display to easy acknowledging.
+As its name, it's a **systems monitor dashboard**, which means that it will get all those important events (non OK states) from a monitoring system and will put them on a single display to easy acknowledging.
 
 Actually there are three major backends supported:
 
