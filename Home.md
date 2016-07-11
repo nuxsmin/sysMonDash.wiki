@@ -4,10 +4,11 @@
 
 As its name, it's a systems monitor dashboard, which means that it will get all those important events (non OK states) from a monitoring system and will put them on a single display to easy acknowledging.
 
-Actually there are two major backends supported:
+Actually there are three major backends supported:
 
 * Icinga/Nagios: through status.dat file or livestatus plugin (recomended)
 * Zabbix: through its own web API
+* Check_MK: through livestatus socket (UNIX or TCP)
 
 There are some nice features that would improve the event handling:
 
