@@ -60,9 +60,11 @@ You can also generate a fixed password, so you can access to sysMonDash configur
 
 ## How events are filtered?
 
-sysMonDash only gets those events that are in a non OK state and you can set some filters to avoid some hosts/services from being shown at the main display, but they will be always shown at the "Show All" display.
+sysMonDash only gets those events that are in a non OK state and you can set some filters to avoid some hosts/services from being shown at the main display, but they will be always shown on the "Show All" display.
 
-When some host/service is filtered out by any rule at the main display, the applied filter will be shown at the "Status Detail" column of each event. 
+When some host/service is filtered out by any rule on the main display, the applied filter will be shown at the "Status Detail" column of each event.
+
+Filtered events will be always shown on the main display when they are triggered and during the "New event timeout", after that, they only will be visible on the "Show All" display.
 
 ## What is a sysMonDash type backend?
 
